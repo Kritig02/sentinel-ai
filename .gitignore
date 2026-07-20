@@ -1,0 +1,46 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs/Editors
+.vscode/
+.idea/
+*.swp
+
+# Python Ignore Rules
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.hypothesis/
+poetry.lock
+
+# Python Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Node/Frontend Ignore Rules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# Local Evaluation Artifacts (optional ignore placeholders)
+*.log
+.DS_Store
