@@ -29,6 +29,19 @@ STOP and ask.
 
 AI must not guess architecture.
 
+### Evidence-Based Decisions
+
+AI must not infer architecture from folder names alone.
+
+Before making architectural claims:
+
+1. Verify the information exists in project documentation.
+2. Reference the exact source document.
+3. If the information is not documented, ask for clarification.
+
+Folder names do not define architecture.
+Documentation defines architecture.
+
 ## Sentinel AI Engineering Rules
 
 ### Rule 1
